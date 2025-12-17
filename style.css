@@ -1,0 +1,52 @@
+@font-face{
+    font-family: GOWfont;
+ 
+}
+ 
+ 
+html{
+    background-color: rgb(0, 0, 0);
+}
+ 
+body{
+    margin: 0 auto 0 auto;
+    max-width: 1000px;
+    border-left: 1px solid rgb(0, 0, 0);
+    border-right: 1px solid rgb(0, 0, 0);
+}
+ 
+header img{
+    width: auto;
+    height: auto;
+}
+header h1{
+    color: red;
+    text-align: center;
+    margin-top: 40px;
+    font-family: GOWfont;
+    font-size: 60px;
+}
+ 
+nav ul, a{
+    color: blue;
+    font-size: 40px;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 24px;
+    font-family: GOWfont;
+    text-decoration: none;
+ 
+@media(max-width: 720px){
+    dispaly: block;
+    text-align: none;
+}
+}
+
+p{
+    text-align: left;
+    color: blueviolet;
+    font-family: GOWfont;
+    font-size: 25px;
+
+}
